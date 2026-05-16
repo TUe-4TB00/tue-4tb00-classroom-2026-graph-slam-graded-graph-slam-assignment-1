@@ -1,0 +1,9 @@
+# Note: On Windows, install dependencies via `environment.yml` with Conda.
+# `requirements.txt` cannot install Conda/Miniconda itself.
+numpy
+pytest
+ipykernel
+graphviz
+# Linux/macOS pip fallback (Windows should use conda-forge gtsam)
+gtsam; platform_system != "Windows"
+matplotlib
